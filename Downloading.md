@@ -19,3 +19,5 @@ As Maven dependency:
   <type>pom</type>
 </dependency>
 ```
+
+Download jar [here](https://github.com/CityVibes/RxAnnotations/releases/download/v0.0.1/rxannotations-0.0.1.jar).
