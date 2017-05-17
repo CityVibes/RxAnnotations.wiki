@@ -20,4 +20,4 @@ As Maven dependency:
 </dependency>
 ```
 
-Download jar [here](https://github.com/CityVibes/RxAnnotations/releases/download/v0.0.1/rxannotations-0.0.1.jar).
+Download jar [here](https://github.com/CityVibes/RxAnnotations/releases/download/v0.0.2/rxannotations-0.0.2.jar).
