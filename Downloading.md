@@ -1,9 +1,9 @@
 As a Gradle dependency:
 ```
-provided 'com.juliusscript.rxannotation:rxannotations:0.0.1'
-apt 'com.juliusscript.rxannotation:rxannotations:0.0.1'
+provided 'com.juliusscript.rxannotation:rxannotations:0.0.2'
+apt 'com.juliusscript.rxannotation:rxannotations:0.0.2'
 //or
-annotationProcessor 'com.juliusscript.rxannotation:rxannotations:0.0.1'
+annotationProcessor 'com.juliusscript.rxannotation:rxannotations:0.0.2'
 ```
 If you haven't yet include RxJava and/or RxAndroid:
 ```
@@ -15,7 +15,7 @@ As Maven dependency:
 <dependency>
   <groupId>com.juliusscript.rxannotation</groupId>
   <artifactId>rxannotations</artifactId>
-  <version>0.0.1</version>
+  <version>0.0.2</version>
   <type>pom</type>
 </dependency>
 ```
